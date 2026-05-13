@@ -5,7 +5,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&color=58A6FF&center=true&vCenter=true&width=800&lines=learning+something+new+every+time+i+vibe+code;turning+random+ideas+into+working+projects;build+break+fix+repeat;engineering+student+with+too+many+ideas" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&color=58A6FF&center=true&vCenter=true&width=800&lines=learning+something+new+every+time+i+use+Ai+to+code;turning+random+ideas+into+working+projects;build+break+fix+repeat;engineering+student+with+too+many+ideas" />
 </p>
 
 <br/>
